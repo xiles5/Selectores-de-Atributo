@@ -1,0 +1,84 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+ul {
+  list-style-type: none;
+  padding-left: 40px;
+}
+
+li::before {
+ content: "★";
+  font-size: 18px;
+  color: gray;
+
+}
+li:hover::before{
+    color:#E10C01;
+    
+}
+
+body{
+    width: 80%;
+    margin: 0 auto;
+    font-family: "Nunito", sans-serif;
+}
+h1{
+    text-align: center;
+    color: steelblue;
+    font-size: 40px;
+    
+    
+}
+h2{
+    text-align: center;
+    background-color: rgba(255, 0, 0, 0.719);
+    color: white;
+     
+}
+h3{
+color: steelblue;
+}
+nav{
+    text-align: center;
+}
+button{
+    border-color: rgba(255, 0, 0, 0.719);
+    border-radius: 5px;
+ margin-left: 70px;
+ margin-right: 50px;
+ color: rgba(255, 0, 0, 0.719);
+ background-color: white;
+ padding: 10px ;
+
+ 
+}
+button:hover{
+    background-color: rgba(255, 0, 0, 0.719);
+    color: white;
+    
+    
+}
+.recuadro{
+    border: 2px solid rgba(255, 0, 0, 0.719);
+    border-radius: 5px ;
+    width: 90%;
+     margin: 0 auto;
+    padding: 10px;
+    
+}
+a[target="_blank"]::after{
+    content: url("compartir.svg") ;
+    
+    
+}
+
+a[target="_blank"]:hover{
+    font-size:18px ;
+    font-weight: bold;
+}
+#telefono::before{
+content: url("telephone.svg");
+}
+#mail::after{
+content: url("mail.svg");
+}
